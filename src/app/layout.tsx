@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans, Source_Serif_4 } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import Header from "@/components/Header";
+import SiteBanner from "@/components/SiteBanner";
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -126,6 +127,7 @@ export default function RootLayout({
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <SiteBanner />
         <Analytics />
         <GoogleAnalytics gaId="G-NLFDVKD836" />
       </body>
