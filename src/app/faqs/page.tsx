@@ -122,7 +122,7 @@ export default function FaqsPage() {
 
             {/* Sidebar */}
             <FadeIn className="lg:col-span-4">
-              <div className="lg:sticky lg:top-28 rounded-[24px] border border-ink-100 bg-ink-50 p-10">
+              <div className="lg:sticky lg:top-[calc(7rem+var(--site-banner-h,0px))] rounded-[24px] border border-ink-100 bg-ink-50 p-10">
                 <Eyebrow className="mb-5">Still stuck?</Eyebrow>
                 <h3 className="mb-4">We&rsquo;re happy to help</h3>
                 <p className="text-[15px] text-ink-500 leading-[1.65] mb-8">

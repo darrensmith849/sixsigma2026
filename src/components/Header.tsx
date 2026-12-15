@@ -86,7 +86,8 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-[var(--dur)] ease-[var(--ease)] ${
+      style={{ top: "var(--site-banner-h, 0px)" }}
+      className={`fixed left-0 right-0 z-50 transition-all duration-[var(--dur)] ease-[var(--ease)] ${
         scrolled
           ? "bg-white/90 backdrop-blur-md [box-shadow:var(--shadow-md)]"
           : "bg-white/80 backdrop-blur-md"
@@ -138,8 +139,8 @@ export default function Header() {
           mobileOpen ? "translate-x-0" : "translate-x-full"
         }`}
         style={{
-          top: scrolled ? 68 : 80,
-          height: `calc(100vh - ${scrolled ? 68 : 80}px)`,
+          top: `calc(var(--site-banner-h, 0px) + ${scrolled ? 68 : 80}px)`,
+          height: `calc(100vh - var(--site-banner-h, 0px) - ${scrolled ? 68 : 80}px)`,
         }}
       >
         <nav className="p-6 pb-12">

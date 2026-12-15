@@ -163,6 +163,8 @@ html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
+    /* Room for the closure banner above the fixed header (SiteBanner); 0 without one. */
+    padding-top: var(--site-banner-h, 0px);
   }
 
   /* ─── Refined typography scale ─── */

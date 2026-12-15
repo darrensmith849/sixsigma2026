@@ -75,7 +75,7 @@ export default function ContactPage() {
       </section>
 
       {/* ─── Form + Contact card ─── */}
-      <section id="enquiry-form" className="bg-ink-50 py-24 md:py-32 scroll-mt-24">
+      <section id="enquiry-form" className="bg-ink-50 py-24 md:py-32 scroll-mt-[calc(6rem+var(--site-banner-h,0px))]">
         <div className="container-wide">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             {/* Form card */}

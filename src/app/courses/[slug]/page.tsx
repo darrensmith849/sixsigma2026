@@ -263,7 +263,7 @@ export default async function CourseDetailPage({
 
             {/* Sticky enquire card */}
             <FadeIn className="lg:col-span-5">
-              <div className="lg:sticky lg:top-28">
+              <div className="lg:sticky lg:top-[calc(7rem+var(--site-banner-h,0px))]">
                 <div className="rounded-[24px] border border-ink-100 bg-white p-8 [box-shadow:var(--shadow-lg)]">
                   <Eyebrow className="mb-5">Enquire</Eyebrow>
                   <h3 className="mb-6">Reserve your seat</h3>
